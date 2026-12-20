@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Replace https://your-domain.example/ with your live domain and path
+# (for example https://username.github.io/repository-name/) before publishing.
+Sitemap: https://your-domain.example/sitemap.xml
