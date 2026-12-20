@@ -3,4 +3,4 @@ Allow: /
 
 # Live site: https://afonsopascoal11-gif.github.io/SkyView-AeroView/
 # If you connect a custom domain later, update the Sitemap URL below.
-Sitemap: https://afonsopascoal11-gif.github.io/SkyView-AeroView/sitemap.xml
+Sitemap: https://skyviewaeroview.cccdrones.com/sitemap.xml
